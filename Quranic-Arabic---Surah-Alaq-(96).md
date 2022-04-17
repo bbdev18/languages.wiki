@@ -7,7 +7,11 @@ Ayat 1 `ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ
 `خَلَقَ` - Must be past tense as it does not start with `أنيت` letters, the pronoun is `هو`.
 | Pronoun| Verb|
 | ----------- | ----------- |
-| `خَلَقَ`| `هو`       |
+| `خَلَقَ`| `هو` |
 
+Mafool - `مفعول`
 
-To add a table, use three or more hyphens (---) to create each column’s header, and use pipes (|) to separate each column. For compatibility, you should also add a pipe on either end of the row.
+`بِٱسْمِ`
+
+Note that the `بِ` has an affect on noun so the `م` giving it the kasrah `أسمِ` so it puts in the condition or `حال` of `جر`.
+ 
