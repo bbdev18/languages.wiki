@@ -1,3 +1,18 @@
+# Purpose/Outcomes of Lessons
+
+1. How does learning and knowing the basic meanings of the words and sentences give us a better understanding
+
+2. Understand the amazing structure of sentences/ayat through balagah...why the words chosen, style, sentence structure, ryhme scheme was chosen:
+2.1 Surah alaq - middle portion of surah ends with alif maksoora each time. Then it changes signalling a new idea or new/different thought
+2.2 verbal sentences has 6 permuations - each permutation has a certain impact and effect and the most approriate choice.
+2.2.1 A bedouin heard a man say an ayat, and they said no your are wrong Allah would never say cut off the hand and then the most merciful...
+2.3 words - have deep meanings from their roots - and their associations we have them:
+2.3.1 harakaat (movement) / sakanaat (stillness) - quran and in salaah!
+2.3.2 damma, fatha, kasra
+2.3.3 breath, blow, wind/gust - nafasa, nafaha, nafagha (sh hamza yusuf intro to hans wehr)
+2.4 Names of people how they used, derived and in the quran
+
+3. Tafsir, meaning, sabab an nuzul
 Lesson 2 
 
 Surah Alaq revealed without itlaaq `أطلاق` restriction. Surah mudathir came after there was a delay( probably after surah duha?)
@@ -47,6 +62,37 @@ The waw in the ayat before rabbuka - `ٱقْرَأْ وَرَبُّكَ` can be 
 1. `واو إبتداء`/`واو إستؤناف` - Waw of beginning or commencing with a new idea like "and how is everyone doing?". It 
 is not connected to something previously. 
 2. `واو حالية` - waw of condition so it would mean whilst. Like - "I ate my food whilst reading"
+
+` ٱلْأَكْرَمُ` - sifa to rabuka - your generous lord. Also forms part of degree of comparison:
+- kareem - akram
+- atheem - i'tham
+- ssageer - asgar
+- nasseer - ansar
+- and Allah creating us is one of the most generous gifts he gave us...to know him
+`ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ`- Why is it rabu with damma, as its subject of sentence (mubtada marfoo' bidamma) and al akram the predicate - your rab is generous
+
+Why is this, as Allah ta-aala is musabibul asbaab - ultimate sustainer.
+
+Note, the tanween on rab is missing as its part of of-phrase with ka (mudaaf mudaafun ilay)
+
+Note, PN can be of 2 forms - complete - munfasil(separated), or abbreviated (attached)- muttasil
+
+So ka - is mutassil - singular, male, 2nd person
+
+1st person - mutakallim
+2nd person - mukhaatib
+3rd person - ghaa'ib
+
+PN Table
+
+A PN when in abbreviated/attached (mutassil) form can be attached to a Noun,Verb,Particle
+
+1. PN + verb - PN object
+2. PN + noun - PN second part of of-phrase - mudaafun ilay
+3. PN + particle - Jaar majroor
+
+Nasiha - ibn qayim - said that jahannam is like a mercy. We are given this life with
+trials and tribulations to purify ourselves. And through acts of worship with salaah, jummah, umrah, zakaat, staying away from haraam, istigfaar, then punishment in grave, judgement, and then only jahannam. (Question - would punishment in grave lesson what you would get in Jahannam or only a taste of what is to come)
 
 ## Ayat 4 - `ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ`
 
