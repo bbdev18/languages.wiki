@@ -3,13 +3,21 @@
 1. How does learning and knowing the basic meanings of the words and sentences give us a better understanding
 
 2. Understand the amazing structure of sentences/ayat through balagah...why the words chosen, style, sentence structure, ryhme scheme was chosen:
+
 2.1 Surah alaq - middle portion of surah ends with alif maksoora each time. Then it changes signalling a new idea or new/different thought
+
 2.2 verbal sentences has 6 permuations - each permutation has a certain impact and effect and the most approriate choice.
+
 2.2.1 A bedouin heard a man say an ayat, and they said no your are wrong Allah would never say cut off the hand and then the most merciful...
+
 2.3 words - have deep meanings from their roots - and their associations we have them:
+
 2.3.1 harakaat (movement) / sakanaat (stillness) - quran and in salaah!
+
 2.3.2 damma, fatha, kasra
+
 2.3.3 breath, blow, wind/gust - nafasa, nafaha, nafagha (sh hamza yusuf intro to hans wehr)
+
 2.4 Names of people how they used, derived and in the quran
 
 3. Tafsir, meaning, sabab an nuzul
