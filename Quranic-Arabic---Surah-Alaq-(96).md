@@ -19,6 +19,9 @@ Surah Alaq revealed without itlaaq `أطلاق` restriction. Surah mudathir came
 
 ## Ayat 1 `ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ`
 
+`ٱقْرَأْ بِٱسْمِ` - when we look at this construction we need to practice reading in the name of Allah, then replace iqra with "doing", "reading", "sleeping", "driving"...hakatha or
+whatever you are doing - will add barakah to it.
+
 `خَلَقَ` - Must be past tense as it does not start with `أنيت` letters, the pronoun is `هو`.
 | Pronoun| Verb|
 | ----------- | ----------- |
@@ -47,7 +50,7 @@ Why does Allah mention `ٱلْإِنسَـٰنَ`:
 
 `مِنْ عَلَقٍ` - this is a jaar and majroor construction where the min is putting the noun alaq in jar with the 
 kasratayn. 
-Alaqin - meaning to hang on to cling on to something. `مجتمل أدم` - blood that has gathered or clotted.
+Alaqin - meaning to hang on to cling on to something. `مجتمل أدم` - blood that has gathered or clotted. No reason to be arrogant you were created from an insignificant thing. Also you should honour your mother here as she carried you.
 
 Advice - `نسيحة`
 
@@ -96,9 +99,28 @@ trials and tribulations to purify ourselves. And through acts of worship with sa
 
 ## Ayat 4 - `ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ`
 
+Alathee - conjunctive noun/relative noun links to word/phrase before, also fixed form (mabneeyun) - what is it referring to? -> Rabuka. Its haal or condition would be the
+same as rabuka - but its mabneey so you can't see it as its hidden.
+- it can also be badl (substitution) or sifa (description)
+
+Ismul mawsoola - relative conjunction - what comes after it (Alathee) is called the ssilat as it explains further the alathee.
+
+Allama - Maadin (past tense), modified as it has shaddad on middle letter. Alama means to know, Allama means to make know - teach. PN - huwa and its the doer.
+
+The pen here is significant as it relates to knowledge and the preservation of deen. Our PM (s) could not read or write yet Allah ta-aala taught him as He is the Musabibul Asbaad.
+
 ## Ayat 5 - `عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ`
 
+Learn in order to know what you don't know, don't be ignorant or arrogant.
+
 ## Ayat 6 - `كَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ`
+
+Kalla
+- Can be used here as haqq-qqan most definetly. Particle of emphasis 
+- Used for ta'keed
+- Rebuttal/refuation - Nay
+- Particle of rada'
+- has no effect on grammar of sentence?
 
 ## Ayat 7 - `أَن رَّءَاهُ ٱسْتَغْنَىٰٓ`
 
